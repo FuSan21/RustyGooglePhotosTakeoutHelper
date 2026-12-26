@@ -8,6 +8,15 @@ This is a Rust port of [GooglePhotosTakeoutHelper Neo](https://github.com/Xentra
 > **Files are moved out of the input folder.** Keep your Takeout archives until you have checked the result, use
 > `--keep-input`, or look at `--dry-run` first.
 
+## Download
+
+Get the program for your system from the
+[releases page](https://github.com/FuSan21/RustyGooglePhotosTakeoutHelper/releases) and unpack it. It needs no
+installation. It is not code-signed, so Windows (*More info*, *Run anyway*) and macOS
+(`xattr -d com.apple.quarantine gpth`) ask for confirmation the first time.
+
+To build it yourself, use `cargo build --release` with Rust 1.100 or newer.
+
 ## Use
 
 ```sh
@@ -22,8 +31,6 @@ gpth --fix ~/old-photos
 ```
 
 Started without options, it asks for everything step by step. `gpth --help` lists all options.
-
-Build it with `cargo build --release` (Rust 1.100 or newer); the program is `target/release/gpth`.
 
 ## What it does
 
