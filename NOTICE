@@ -1,0 +1,12 @@
+gpth (Rust)
+
+This program is a reimplementation in Rust of GooglePhotosTakeoutHelper Neo
+(https://github.com/Xentraxx/GooglePhotosTakeoutHelper_Neo) by Xentraxx,
+jaimetur and contributors, licensed under the Apache License 2.0, which in turn
+is based on GooglePhotosTakeoutHelper by TheLastGimbus
+(https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper).
+
+The source code was rewritten and its behaviour changed in several places. The
+README lists the differences. The lists of localised folder names, edited-file
+suffixes and file extensions, and the rules for matching JSON sidecar files, are
+derived from the original project.
